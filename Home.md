@@ -1,4 +1,4 @@
-This is the ACCESS fork of CMEPS (`ESCOMP/CMEPS/` -- the [canonical repository](https://github.com/ESCOMP/CMEPS/)), used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3), see http://access-om3-configs.access-hive.org.au/ and https://github.com/accESS-NRI/access-om3-configs for details). It's built into [access3-share](https://github.com/accESS-NRI/access3-share) using submodules.
+This is the ACCESS fork of **CMEPS** (`ESCOMP/CMEPS/` -- the [canonical repository](https://github.com/ESCOMP/CMEPS/)), used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3), see http://access-om3-configs.access-hive.org.au/ and https://github.com/accESS-NRI/access-om3-configs for details). It's built into [access3-share](https://github.com/accESS-NRI/access3-share) using submodules.
 
 This fork management approach is also used in many OM3 components, examples:
  1. https://github.com/access-nri/mom6/wiki
@@ -11,7 +11,7 @@ Versions in this repository follow the upstream version, with a modifier for any
 
 e.g. 
 
-`cmeps1.1.32-1` is ACCESS version 1 based on [text](https://github.com/ESCOMP/CMEPS/releases/tag/cmeps1.1.32) `cmeps1.1.32`
+`cmeps1.1.32-1` is ACCESS version 1 based on [the upstream version](https://github.com/ESCOMP/CMEPS/releases/tag/cmeps1.1.32) `cmeps1.1.32`
 
 versions in this repository should be added to the git submodule [text](https://github.com/ACCESS-NRI/access3-share/tree/main/CMEPS).
 
