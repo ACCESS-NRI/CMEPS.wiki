@@ -1,5 +1,27 @@
-This is the ACCESS fork of CMEPS
+This is the ACCESS fork of CMEPS (`ESCOMP/CDEPS/` -- the [canonical repository](https://github.com/ESCOMP/CDEPS/)), used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3), see http://access-om3-configs.access-hive.org.au/ and https://github.com/accESS-NRI/access-om3-configs for details). It's built into [access3-share](https://github.com/accESS-NRI/access3-share) using submodules.
 
-It's used for occasional development work and built into [access3-share](https://github.com/accESS-NRI/access3-share) with some patches applied.
+This fork management approach is also used in many OM3 components, examples:
+ 1. https://github.com/access-nri/mom6/wiki
+ 1. https://github.com/ACCESS-NRI/WW3/wiki
+ 1. https://github.com/ACCESS-NRI/CICE/wiki
 
-Please use the [canonical repository](https://github.com/ESCOMP/CDEPS/) for everything.
+# Versions
+
+Versions in this repository follow the upstream version, with a modifier for any fork (i.e. ACCESS) specific commits.
+
+e.g. 
+
+
+`cdeps1.0.87-1` is ACCESS version 1 based on the upstream version `cdeps1.0.87`
+
+versions in this repository should be added to the git submodule [text](https://github.com/ACCESS-NRI/access3-share/tree/main/CMEPS).
+
+# Updating
+
+To update from upstream, any local commits need to be re-applied on top of the upstream commits. e.g. cherry-pick the access specific commits which are needed onto the desired upstream version
+
+For a release, make a new branch with the name `<upstream-version>-x` and version the release `<upstream-version>-0`, to represent the first ACCESS release based on `<upstream-version>`. For changes without updating from upstream (or updating between upstream releases), add the changes to this same branch and increment the access version only.
+
+For example, the `cdeps1.0.87-x` branch contains some upstream CMEPS and some ACCESS specific commits since the upstream release of `cdeps1.0.87`. The git tags on this repository, `cdeps1.0.87-0`, `cdeps1.0.87-1`, `cdeps1.0.87-2` etc all used commits from that branch.
+
+In the future, some ACCESS specific commits from `cdeps1.0.87-x` will be re-applied to a new `cdeps1.0.88-x` branch if they are needed. Because they are re-applied on top of a new upstream version, they become new commits (with the same content) and have a new commit hash.
